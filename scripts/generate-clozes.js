@@ -14,12 +14,12 @@ const OUT = 'data/clozes.json';
 const existing = !FORCE && fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, 'utf8')) : {};
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
-const NUMBERS = new Set('one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen twenty thirty forty fifty hundred thousand'.split(' '));
-const FRACTIONS = new Set('half thirds fourths fifths'.split(' '));
+const NUMBERS = new Set('one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty twenty-one thirty forty forty-eight fifty hundred thousand'.split(' '));
+const FRACTIONS = new Set('half thirds two-thirds three-fourths fourths fifths'.split(' '));
 const UNITS = new Set('year years day days month months'.split(' '));
 // Function words: never blanked, whatever their capitalisation.
 const STOP = new Set(`the a an and or but nor of in on at by for from to with without within upon under over into onto than then there thereof
-  therefor thereby therein thereon herein hereof hereby shall may will would should can could must be been being is are was were am do does did
+  therefor thereby therein thereon thereupon thereafter herein hereof hereby shall may will would should can could must be been being is are was were am do does did
   have has had having not no any all each every some such other same both either neither its it's it he him his she her they them their theirs
   we us our ours you your who whom whose which what that this these those as if unless until when whenever where while whether so also only
   between among through throughout before after during against above out up off per via yet too very more most less least else`.split(/\s+/));

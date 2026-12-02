@@ -350,5 +350,226 @@
  "a7": {
   "section": "Ratification",
   "title": "Ratification"
+ },
+ "am1": {
+  "section": "Religion, speech, press, assembly and petition",
+  "title": "First Amendment freedoms"
+ },
+ "am2": {
+  "section": "The right to bear arms",
+  "title": "Right to keep and bear arms"
+ },
+ "am3": {
+  "section": "Quartering of soldiers",
+  "title": "No forced quartering"
+ },
+ "am4": {
+  "section": "Searches and seizures",
+  "title": "Searches, seizures and warrants"
+ },
+ "am5": {
+  "section": "Rights of the accused and of property",
+  "title": "Grand jury, double jeopardy, self-incrimination, due process"
+ },
+ "am6": {
+  "section": "Rights in criminal trials",
+  "title": "Fair criminal trial"
+ },
+ "am7": {
+  "section": "Jury trial in civil cases",
+  "title": "Civil jury trials"
+ },
+ "am8": {
+  "section": "Bail, fines and punishment",
+  "title": "Excessive bail and cruel punishment"
+ },
+ "am9": {
+  "section": "Rights retained by the people",
+  "title": "Unlisted rights"
+ },
+ "am10": {
+  "section": "Powers reserved to the states and the people",
+  "title": "Reserved powers"
+ },
+ "am11": {
+  "section": "Suits against states",
+  "title": "State immunity from certain suits"
+ },
+ "am12": {
+  "section": "Election of the President and Vice President",
+  "title": "Separate electoral ballots",
+  "notes": "The sentence about the Vice President acting if the House had not chosen by March 4 was superseded by the Twentieth Amendment, Section 3."
+ },
+ "am13s1": {
+  "section": "Abolition of slavery",
+  "title": "Slavery abolished"
+ },
+ "am13s2": {
+  "section": "Enforcing the abolition of slavery",
+  "title": "Enforcement"
+ },
+ "am14s1": {
+  "section": "Citizenship, due process and equal protection",
+  "title": "Citizenship and equal protection"
+ },
+ "am14s2": {
+  "section": "Apportionment of Representatives",
+  "title": "Apportionment and voting penalty",
+  "notes": "The terms about male citizens aged twenty-one have been overtaken: the Nineteenth Amendment barred denying the vote because of sex, and the Twenty-sixth lowered the voting age to eighteen."
+ },
+ "am14s3": {
+  "section": "Disqualification for insurrection",
+  "title": "Insurrection disqualification"
+ },
+ "am14s4": {
+  "section": "The public debt",
+  "title": "War debts"
+ },
+ "am14s5": {
+  "section": "Enforcing the Fourteenth Amendment",
+  "title": "Enforcement"
+ },
+ "am15s1": {
+  "section": "Voting rights and race",
+  "title": "No racial voting bar"
+ },
+ "am15s2": {
+  "section": "Enforcing voting rights",
+  "title": "Enforcement"
+ },
+ "am16": {
+  "section": "Income tax",
+  "title": "Federal income tax"
+ },
+ "am17c1": {
+  "section": "Direct election of Senators",
+  "title": "Senators elected by the people"
+ },
+ "am17c2": {
+  "section": "Direct election of Senators",
+  "title": "Filling Senate vacancies"
+ },
+ "am17c3": {
+  "section": "Direct election of Senators",
+  "title": "Sitting Senators unaffected"
+ },
+ "am18s1": {
+  "section": "Prohibition of liquor",
+  "title": "Liquor banned",
+  "notes": "The whole Eighteenth Amendment was repealed by the Twenty-first Amendment in 1933."
+ },
+ "am18s2": {
+  "section": "Enforcing Prohibition",
+  "title": "Shared enforcement",
+  "notes": "The whole Eighteenth Amendment was repealed by the Twenty-first Amendment in 1933."
+ },
+ "am18s3": {
+  "section": "Deadline for ratifying Prohibition",
+  "title": "Seven-year deadline",
+  "notes": "The whole Eighteenth Amendment was repealed by the Twenty-first Amendment in 1933."
+ },
+ "am19c1": {
+  "section": "Women’s suffrage",
+  "title": "No voting bar based on sex"
+ },
+ "am19c2": {
+  "section": "Women’s suffrage",
+  "title": "Enforcement"
+ },
+ "am20s1": {
+  "section": "When terms begin and end",
+  "title": "January term dates"
+ },
+ "am20s2": {
+  "section": "Meetings of Congress",
+  "title": "Yearly meeting"
+ },
+ "am20s3": {
+  "section": "Succession before inauguration",
+  "title": "President-elect dies or fails to qualify"
+ },
+ "am20s4": {
+  "section": "Death of a candidate in a contingent election",
+  "title": "Contingent election deaths"
+ },
+ "am20s5": {
+  "section": "Effective date",
+  "title": "When Sections 1 and 2 start"
+ },
+ "am20s6": {
+  "section": "Deadline for ratification",
+  "title": "Seven-year deadline"
+ },
+ "am21s1": {
+  "section": "Repeal of Prohibition",
+  "title": "Eighteenth Amendment repealed"
+ },
+ "am21s2": {
+  "section": "State control of liquor",
+  "title": "Dry states protected"
+ },
+ "am21s3": {
+  "section": "Ratification by conventions",
+  "title": "Seven-year deadline"
+ },
+ "am22s1": {
+  "section": "Presidential term limits",
+  "title": "Two-term limit"
+ },
+ "am22s2": {
+  "section": "Deadline for ratification",
+  "title": "Seven-year deadline"
+ },
+ "am23s1c1": {
+  "section": "Presidential electors for the District of Columbia",
+  "title": "The District appoints electors"
+ },
+ "am23s1c2": {
+  "section": "Presidential electors for the District of Columbia",
+  "title": "Number and role of District electors"
+ },
+ "am23s2": {
+  "section": "Enforcing District representation",
+  "title": "Enforcement"
+ },
+ "am24s1": {
+  "section": "Poll taxes",
+  "title": "No poll tax in federal elections"
+ },
+ "am24s2": {
+  "section": "Enforcing the poll tax ban",
+  "title": "Enforcement"
+ },
+ "am25s1": {
+  "section": "Presidential vacancy",
+  "title": "Vice President becomes President"
+ },
+ "am25s2": {
+  "section": "Vice presidential vacancy",
+  "title": "Filling the vice presidency"
+ },
+ "am25s3": {
+  "section": "Voluntary transfer of power",
+  "title": "President declares inability"
+ },
+ "am25s4c1": {
+  "section": "Involuntary transfer of power",
+  "title": "Declared unable by others"
+ },
+ "am25s4c2": {
+  "section": "Involuntary transfer of power",
+  "title": "Dispute over the President’s return"
+ },
+ "am26s1": {
+  "section": "Voting age",
+  "title": "Voting at eighteen"
+ },
+ "am26s2": {
+  "section": "Enforcing the voting age",
+  "title": "Enforcement"
+ },
+ "am27": {
+  "section": "Congressional pay",
+  "title": "Delayed pay changes"
  }
 }

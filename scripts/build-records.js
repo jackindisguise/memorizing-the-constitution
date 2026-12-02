@@ -12,12 +12,20 @@ const ARTICLES = {
   1: 'Article I - Legislative Branch', 2: 'Article II - Executive Branch', 3: 'Article III - Judicial Branch',
   4: 'Article IV - The States', 5: 'Article V - Amendments', 6: 'Article VI - Supremacy and Oaths', 7: 'Article VII - Ratification',
 };
-const deck = (s) => (s.article === 0 ? '00. Preamble' : `${String(s.article).padStart(2, '0')}. ${ARTICLES[s.article]}`);
+// Short topic of each amendment, in order, for its sub-deck name.
+const AMENDMENTS = [
+  'Religion and Expression', 'Right to Bear Arms', 'Quartering Soldiers', 'Search and Seizure', 'Due Process', 'Criminal Trials', 'Civil Jury Trials', 'Bail and Punishment', 'Unlisted Rights', 'Reserved Powers', 'Suits Against States', 'Electing the President', 'Abolition of Slavery', 'Citizenship and Equal Protection', 'Voting and Race', 'Income Tax', 'Election of Senators', 'Prohibition', "Women's Suffrage", 'Terms and Succession', 'Repeal of Prohibition', 'Presidential Term Limits', 'Electors for D.C.', 'Poll Taxes', 'Succession and Disability', 'Voting Age', 'Congressional Pay',
+];
+const pad = (n) => String(n).padStart(2, '0');
+const deck = (s) => {
+  if (s.amendment) return `08. Amendments::${pad(s.amendment)}. Amendment ${s.roman} - ${AMENDMENTS[s.amendment - 1]}`;
+  return s.article === 0 ? '00. Preamble' : `${pad(s.article)}. ${ARTICLES[s.article]}`;
+};
 
 // "Article I, Section 3, Clause 6"; the section and clause parts are left out where they do not exist or are the only one.
 const reference = (s, n) => {
   if (s.article === 0) return 'Preamble';
-  const parts = [`Article ${s.roman}`];
+  const parts = [s.amendment ? `Amendment ${s.roman}` : `Article ${s.roman}`];
   if (s.section) parts.push(`Section ${s.section}`);
   if (s.clauses.length > 1) parts.push(`Clause ${n}`);
   return parts.join(', ');
@@ -35,9 +43,10 @@ for (const s of sections) {
     if (plain(z) !== esc(c.text)) throw new Error(`${id}: the cloze text does not match the Constitution's wording`);
     if (!/\{\{c1::/.test(z)) throw new Error(`${id}: no deletions`);
     // Fields follow the "Cloze w/ Section" note type: the reference goes in the Section pill above the text, and the
-    // clause title, section name and any later amendment go in Back Extra (shown below the text on the back only).
+    // clause title, section name, an amendment's ratification date and any later change go in Back Extra (shown below the text on the back only).
     const extra = [`<b>${esc(m.title)}</b>`];
     if (m.section !== m.title) extra.push(esc(m.section));
+    if (s.ratified) extra.push(`Ratified ${s.ratified}`);
     if (m.notes) extra.push(`<i>Later changes:</i> ${esc(m.notes)}`);
     records.push({
       Text: z,

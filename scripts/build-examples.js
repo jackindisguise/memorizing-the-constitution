@@ -23,6 +23,7 @@ if (!browser) throw new Error('No Edge or Chrome found');
 const EXAMPLES = [
   ['cloze', 'a1s8c3', 2, 1280, 720],
   ['amended', 'a1s3c1', 1, 1280, 720],
+  ['amendment', 'am1', 12, 1280, 720],
   ['long', 'a2s1c3', 40, 1280, 720],
   ['phone-cloze', 'a1s8c3', 2, 390, 844, true],
   ['phone-amended', 'a1s3c1', 1, 390, 844, true],

@@ -39,7 +39,7 @@ html {
   align-items: center;
   min-height: 100%;
   margin: 0;
-  padding: 20px;
+  padding: 56px 20px;   /* top: keeps long cards clear of the reference pill */
   box-sizing: border-box;
   text-align: center;
 }
@@ -62,13 +62,13 @@ html {
   text-align: center;
   color: #448aff;
 
-  background: rgba(68, 138, 255, 0.08);
+  background: #eef4ff;     /* solid: a long card scrolls under it */
   border: 1px solid rgba(68, 138, 255, 0.25);
   border-radius: 999px;
 }
 
 .nightMode .section {
-  background: rgba(68, 138, 255, 0.14);
+  background: #25304a;
   border-color: rgba(68, 138, 255, 0.35);
 }
 
@@ -85,6 +85,7 @@ html {
   text-align: left;
   opacity: 0.55;
   user-select: none;
+  filter: blur(0.22em);   /* the neighbours can give an answer away, so only their shape shows */
 }
 
 .context p {
