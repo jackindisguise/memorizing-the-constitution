@@ -1,0 +1,168 @@
+/* Based on the "Cloze w/ Section" note type: centred text, a section pill, an "Extra" box on the back.
+   The neighbouring clauses show above and below the current one, fading with distance. Constitution clauses can run
+   to a few hundred words, so the text is smaller than the original 200% and the card's script shrinks long ones. */
+#qa {
+  position: relative;      /* anchor for the neighbouring clauses and .extra */
+  font-size: 140%;
+}
+
+.front, .back {
+  width: min(720px, 90vw);
+  text-align: left;
+  line-height: 1.5;
+}
+
+/* Shrink the text on narrower screens. The neighbours and .extra are sized as a percentage of #qa,
+   so they scale down with it. */
+@media (max-width: 900px) {
+  #qa { font-size: 120%; }
+}
+
+@media (max-width: 600px) {
+  #qa { font-size: 100%; }
+}
+
+@media (max-width: 380px) {
+  #qa { font-size: 85%; }
+}
+
+/* Size against the page, not 100vh: on phones vh includes the area under the browser/app bars,
+   which makes the card taller than the screen (scrollbar, text pushed below center). */
+html {
+  height: 100%;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100%;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+/* The reference pill, at the top of the screen. */
+.section {
+  position: fixed;
+  top: 28px;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  max-width: 90vw;
+  padding: 0.25em 0.9em;
+  box-sizing: border-box;
+
+  font-size: 70%;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #448aff;
+
+  background: rgba(68, 138, 255, 0.08);
+  border: 1px solid rgba(68, 138, 255, 0.25);
+  border-radius: 999px;
+}
+
+.nightMode .section {
+  background: rgba(68, 138, 255, 0.14);
+  border-color: rgba(68, 138, 255, 0.35);
+}
+
+/* Neighbouring clauses: hung above and below the current one, sized by the card's script to fill the free space. */
+.context {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-size: 85%;
+  line-height: 1.5;
+  text-align: left;
+  opacity: 0.55;
+  user-select: none;
+}
+
+.context p {
+  margin: 0 0 0.8em;
+  flex-shrink: 0;
+}
+
+.context.before {
+  bottom: calc(100% + 0.6em);
+  justify-content: flex-end;   /* the nearest text stays; the furthest is clipped off the top */
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000);
+  mask-image: linear-gradient(to bottom, transparent, #000);
+}
+
+.context.after {
+  top: calc(100% + 0.6em);
+  -webkit-mask-image: linear-gradient(to bottom, #000, transparent);
+  mask-image: linear-gradient(to bottom, #000, transparent);
+}
+
+.context.before p:last-child {
+  margin-bottom: 0;
+}
+
+/* The Extra box sits at the bottom of the screen, over the most faded text, so the next clause stays readable.
+   (The card's script hangs it below the clause instead when a long clause reaches that far.) */
+.extra {
+  position: fixed;
+  bottom: 48px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  width: max-content;
+  max-width: min(90vw, 28em);
+  padding: 0.7em 1em 0.8em 1.1em;
+  box-sizing: border-box;
+
+  text-align: left;
+  font-size: 75%;
+  line-height: 1.45;
+
+  background: #eef4ff;     /* solid: it lies over the faded text */
+  border: 1px solid rgba(68, 138, 255, 0.25);
+  border-left: 4px solid #448aff;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.nightMode .extra {
+  background: #25304a;
+}
+
+/* Space under the box, so it never ends flush with the bottom of the screen when the card scrolls. The box is
+   positioned out of the page flow, where a bottom margin would not lengthen the page, so an empty block hangs below it. */
+.extra::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 1px;
+  height: 48px;
+}
+
+.extra::before {
+  content: "EXTRA";
+  display: block;
+  margin-bottom: 0.35em;
+  font-size: 100%;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #448aff;
+}
+
+.cloze {
+  font-weight: bold;
+  color: blue;
+}
+
+.nightMode .cloze {
+  color: lightblue;
+}

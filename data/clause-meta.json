@@ -1,0 +1,354 @@
+{
+ "preamble": {
+  "section": "The Preamble",
+  "title": "The Preamble"
+ },
+ "a1s1": {
+  "section": "Legislative Vesting Clause",
+  "title": "Legislative Vesting Clause"
+ },
+ "a1s2c1": {
+  "section": "The House of Representatives",
+  "title": "Elections and terms"
+ },
+ "a1s2c2": {
+  "section": "The House of Representatives",
+  "title": "Qualifications"
+ },
+ "a1s2c3": {
+  "section": "The House of Representatives",
+  "title": "Apportionment and census",
+  "notes": "The three-fifths counting rule was superseded by the Fourteenth Amendment, Section 2."
+ },
+ "a1s2c4": {
+  "section": "The House of Representatives",
+  "title": "Vacancies"
+ },
+ "a1s2c5": {
+  "section": "The House of Representatives",
+  "title": "Speaker and impeachment"
+ },
+ "a1s3c1": {
+  "section": "The Senate",
+  "title": "Two senators per state",
+  "notes": "Selection of senators by state legislatures was replaced by direct election in the Seventeenth Amendment."
+ },
+ "a1s3c2": {
+  "section": "The Senate",
+  "title": "Classes and vacancies",
+  "notes": "The Seventeenth Amendment changed how Senate vacancies are filled."
+ },
+ "a1s3c3": {
+  "section": "The Senate",
+  "title": "Qualifications"
+ },
+ "a1s3c4": {
+  "section": "The Senate",
+  "title": "Vice President presides"
+ },
+ "a1s3c5": {
+  "section": "The Senate",
+  "title": "Senate officers"
+ },
+ "a1s3c6": {
+  "section": "The Senate",
+  "title": "Impeachment trials"
+ },
+ "a1s3c7": {
+  "section": "The Senate",
+  "title": "Impeachment penalties"
+ },
+ "a1s4c1": {
+  "section": "Elections and Meetings of Congress",
+  "title": "Times, places and manner"
+ },
+ "a1s4c2": {
+  "section": "Elections and Meetings of Congress",
+  "title": "Annual meeting",
+  "notes": "The Constitution set the meeting for the first Monday in December; the Twentieth Amendment moved it to January 3."
+ },
+ "a1s5c1": {
+  "section": "Rules of Congressional Procedure",
+  "title": "Judging members and quorum"
+ },
+ "a1s5c2": {
+  "section": "Rules of Congressional Procedure",
+  "title": "Rules and discipline"
+ },
+ "a1s5c3": {
+  "section": "Rules of Congressional Procedure",
+  "title": "Journal"
+ },
+ "a1s5c4": {
+  "section": "Rules of Congressional Procedure",
+  "title": "Adjournment"
+ },
+ "a1s6c1": {
+  "section": "Pay, Privileges and Restrictions of Members",
+  "title": "Pay and privileges",
+  "notes": "The Twenty-Seventh Amendment says a change in congressional pay takes effect only after the next House election."
+ },
+ "a1s6c2": {
+  "section": "Pay, Privileges and Restrictions of Members",
+  "title": "Holding two offices"
+ },
+ "a1s7c1": {
+  "section": "How a Bill Becomes Law",
+  "title": "Revenue bills"
+ },
+ "a1s7c2": {
+  "section": "How a Bill Becomes Law",
+  "title": "Presentment and veto"
+ },
+ "a1s7c3": {
+  "section": "How a Bill Becomes Law",
+  "title": "Orders and resolutions"
+ },
+ "a1s8c1": {
+  "section": "Powers of Congress",
+  "title": "Taxing and spending"
+ },
+ "a1s8c2": {
+  "section": "Powers of Congress",
+  "title": "Borrowing"
+ },
+ "a1s8c3": {
+  "section": "Powers of Congress",
+  "title": "Commerce"
+ },
+ "a1s8c4": {
+  "section": "Powers of Congress",
+  "title": "Naturalization and bankruptcy"
+ },
+ "a1s8c5": {
+  "section": "Powers of Congress",
+  "title": "Money and measures"
+ },
+ "a1s8c6": {
+  "section": "Powers of Congress",
+  "title": "Counterfeiting"
+ },
+ "a1s8c7": {
+  "section": "Powers of Congress",
+  "title": "Post offices"
+ },
+ "a1s8c8": {
+  "section": "Powers of Congress",
+  "title": "Patents and copyrights"
+ },
+ "a1s8c9": {
+  "section": "Powers of Congress",
+  "title": "Lower federal courts"
+ },
+ "a1s8c10": {
+  "section": "Powers of Congress",
+  "title": "Piracy and international law"
+ },
+ "a1s8c11": {
+  "section": "Powers of Congress",
+  "title": "Declaring war"
+ },
+ "a1s8c12": {
+  "section": "Powers of Congress",
+  "title": "Raising armies"
+ },
+ "a1s8c13": {
+  "section": "Powers of Congress",
+  "title": "Navy"
+ },
+ "a1s8c14": {
+  "section": "Powers of Congress",
+  "title": "Rules for the military"
+ },
+ "a1s8c15": {
+  "section": "Powers of Congress",
+  "title": "Calling the militia"
+ },
+ "a1s8c16": {
+  "section": "Powers of Congress",
+  "title": "Organizing the militia"
+ },
+ "a1s8c17": {
+  "section": "Powers of Congress",
+  "title": "The capital and federal property"
+ },
+ "a1s8c18": {
+  "section": "Powers of Congress",
+  "title": "Necessary and Proper Clause"
+ },
+ "a1s9c1": {
+  "section": "Limits on Congress",
+  "title": "Migration and importation",
+  "notes": "This clause expired in 1808."
+ },
+ "a1s9c2": {
+  "section": "Limits on Congress",
+  "title": "Habeas corpus"
+ },
+ "a1s9c3": {
+  "section": "Limits on Congress",
+  "title": "Attainder and ex post facto"
+ },
+ "a1s9c4": {
+  "section": "Limits on Congress",
+  "title": "Direct taxes",
+  "notes": "Modified by the Sixteenth Amendment, which allows a federal income tax without apportionment."
+ },
+ "a1s9c5": {
+  "section": "Limits on Congress",
+  "title": "No export taxes"
+ },
+ "a1s9c6": {
+  "section": "Limits on Congress",
+  "title": "No port preferences"
+ },
+ "a1s9c7": {
+  "section": "Limits on Congress",
+  "title": "Appropriations"
+ },
+ "a1s9c8": {
+  "section": "Limits on Congress",
+  "title": "Titles of nobility"
+ },
+ "a1s10c1": {
+  "section": "Limits on the States",
+  "title": "Absolute bans on states"
+ },
+ "a1s10c2": {
+  "section": "Limits on the States",
+  "title": "Import and export duties"
+ },
+ "a1s10c3": {
+  "section": "Limits on the States",
+  "title": "Peacetime forces and compacts"
+ },
+ "a2s1c1": {
+  "section": "The Presidency",
+  "title": "Executive Vesting Clause",
+  "notes": "The Twenty-Second Amendment limits a President to two elected terms."
+ },
+ "a2s1c2": {
+  "section": "The Presidency",
+  "title": "Appointing electors"
+ },
+ "a2s1c3": {
+  "section": "The Presidency",
+  "title": "Electors vote",
+  "notes": "Replaced by the Twelfth Amendment, which has electors vote separately for President and Vice President."
+ },
+ "a2s1c4": {
+  "section": "The Presidency",
+  "title": "Time of choosing"
+ },
+ "a2s1c5": {
+  "section": "The Presidency",
+  "title": "Qualifications"
+ },
+ "a2s1c6": {
+  "section": "The Presidency",
+  "title": "Vacancy",
+  "notes": "Succession and disability are now also governed by the Twenty-Fifth Amendment."
+ },
+ "a2s1c7": {
+  "section": "The Presidency",
+  "title": "Compensation"
+ },
+ "a2s1c8": {
+  "section": "The Presidency",
+  "title": "Oath of office"
+ },
+ "a2s2c1": {
+  "section": "Presidential Powers",
+  "title": "Commander in Chief and pardons"
+ },
+ "a2s2c2": {
+  "section": "Presidential Powers",
+  "title": "Treaties and appointments"
+ },
+ "a2s2c3": {
+  "section": "Presidential Powers",
+  "title": "Recess appointments"
+ },
+ "a2s3": {
+  "section": "Presidential Duties",
+  "title": "Presidential Duties"
+ },
+ "a2s4": {
+  "section": "Impeachment and Removal",
+  "title": "Impeachment and Removal"
+ },
+ "a3s1": {
+  "section": "Judicial Power and Tenure",
+  "title": "Judicial Power and Tenure"
+ },
+ "a3s2c1": {
+  "section": "Jurisdiction of the Federal Courts",
+  "title": "Types of cases",
+  "notes": "The Eleventh Amendment limits suits against a state by citizens of another state or a foreign country."
+ },
+ "a3s2c2": {
+  "section": "Jurisdiction of the Federal Courts",
+  "title": "Original and appellate jurisdiction"
+ },
+ "a3s2c3": {
+  "section": "Jurisdiction of the Federal Courts",
+  "title": "Jury trials for crimes"
+ },
+ "a3s3c1": {
+  "section": "Treason",
+  "title": "Definition of treason"
+ },
+ "a3s3c2": {
+  "section": "Treason",
+  "title": "Punishment for treason"
+ },
+ "a4s1": {
+  "section": "Full Faith and Credit",
+  "title": "Full Faith and Credit"
+ },
+ "a4s2c1": {
+  "section": "Interstate Rights and Extradition",
+  "title": "Privileges and Immunities"
+ },
+ "a4s2c2": {
+  "section": "Interstate Rights and Extradition",
+  "title": "Extradition"
+ },
+ "a4s2c3": {
+  "section": "Interstate Rights and Extradition",
+  "title": "Fugitive Slave Clause",
+  "notes": "Superseded by the Thirteenth Amendment, which abolished slavery."
+ },
+ "a4s3c1": {
+  "section": "New States and Federal Territory",
+  "title": "Admitting new states"
+ },
+ "a4s3c2": {
+  "section": "New States and Federal Territory",
+  "title": "Territory and federal property"
+ },
+ "a4s4": {
+  "section": "Guarantee Clause",
+  "title": "Guarantee Clause"
+ },
+ "a5": {
+  "section": "Amending the Constitution",
+  "title": "Amending the Constitution"
+ },
+ "a6c1": {
+  "section": "Debts, Supremacy and Oaths",
+  "title": "Prior debts"
+ },
+ "a6c2": {
+  "section": "Debts, Supremacy and Oaths",
+  "title": "Supremacy Clause"
+ },
+ "a6c3": {
+  "section": "Debts, Supremacy and Oaths",
+  "title": "Oaths and no religious test"
+ },
+ "a7": {
+  "section": "Ratification",
+  "title": "Ratification"
+ }
+}

@@ -1,0 +1,40 @@
+{{#Section}}
+<div class='section'>{{Section}}</div>
+{{/Section}}
+<div class='context before'>{{Before}}</div>
+<div class='back'>{{cloze:Text}}</div>
+<div class='context after'>{{After}}</div>
+{{#Back Extra}}
+<div class='extra'>{{Back Extra}}</div>
+{{/Back Extra}}
+<script>
+(function () {
+	var el = document.querySelector('.front, .back');
+	var before = document.querySelector('.context.before'), after = document.querySelector('.context.after');
+	function fit() {
+		// Size the current clause first (long ones shrink), then let the neighbours fill what is left of the screen.
+		el.style.fontSize = el.style.width = el.style.maxWidth = '';
+		before.style.height = after.style.height = '0';
+		var tooTall = function () { return el.offsetHeight > window.innerHeight * 0.5; };
+		if (tooTall()) {
+			el.style.maxWidth = el.style.width = 'min(92vw, 960px)';
+			var size = parseFloat(getComputedStyle(el).fontSize);
+			while (tooTall() && size > 14) el.style.fontSize = --size + 'px';
+		}
+		var box = el.getBoundingClientRect(), top = box.top + window.scrollY, bottom = box.bottom + window.scrollY;
+		before.style.height = Math.max(0, top - 80) + 'px';          // 80: room for the pill
+		after.style.height = Math.max(0, window.innerHeight - bottom - 40) + 'px';
+		// On the back: if the Extra box pinned to the bottom would run into a long clause, hang it below the clause instead.
+		var extra = document.querySelector('.extra');
+		if (!extra) return;
+		extra.style.position = extra.style.top = extra.style.bottom = '';
+		if (extra.getBoundingClientRect().top < el.getBoundingClientRect().bottom + 12) {
+			extra.style.position = 'absolute';
+			extra.style.top = 'calc(100% + 12px)';
+			extra.style.bottom = 'auto';
+		}
+	}
+	fit();
+	window.onresize = fit;
+})();
+</script>
