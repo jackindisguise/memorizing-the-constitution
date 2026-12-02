@@ -9,6 +9,15 @@ This project holds everything needed to generate the deck's data and package.
 
 ---
 
+## See also
+
+### Understanding the Constitution
+The companion deck on what each clause does, in plain English.
+
+[![Latest release](https://img.shields.io/github/v/release/jackindisguise/understanding-the-constitution)](https://github.com/jackindisguise/understanding-the-constitution/releases/latest) [![Source](https://img.shields.io/static/v1?label=source&message=GitHub&logo=github&color=181717)](https://github.com/jackindisguise/understanding-the-constitution)
+
+---
+
 ## The deck
 
 - **Covers:** the Preamble, Articles I–VII and all 27 amendments.
