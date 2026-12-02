@@ -57,17 +57,15 @@ Turn on **Bury new siblings** and **Bury review siblings** in the deck options (
 ## Organisation
 Numbered sub-decks, in document order:
 
-| Sub-deck | Cards |
-|---|---:|
-| Preamble | 25 |
-| Article I - Legislative Branch | 911 |
-| Article II - Executive Branch | 379 |
-| Article III - Judicial Branch | 152 |
-| Article IV - The States | 126 |
-| Article V - Amendments | 55 |
-| Article VI - Supremacy and Oaths | 58 |
-| Article VII - Ratification | 9 |
-| Amendments (one sub-deck each, I–XXVII) | 1,235 |
+- **Preamble**: 25 cards
+- **Article I - Legislative Branch**: 911 cards
+- **Article II - Executive Branch**: 379 cards
+- **Article III - Judicial Branch**: 152 cards
+- **Article IV - The States**: 126 cards
+- **Article V - Amendments**: 55 cards
+- **Article VI - Supremacy and Oaths**: 58 cards
+- **Article VII - Ratification**: 9 cards
+- **Amendments (one sub-deck each, I–XXVII)**: 1,235 cards
 
 ---
 
