@@ -1,6 +1,8 @@
 # 📜 Memorizing the Constitution
 
-![Notes](https://img.shields.io/static/v1?label=notes&message=139&color=brightgreen) ![Cards](https://img.shields.io/static/v1?label=cards&message=2950&color=orange) ![Node](https://img.shields.io/static/v1?label=node&message=%E2%89%A522.12&color=339933)
+[![Latest release](https://img.shields.io/github/v/release/jackindisguise/memorizing-the-constitution)](https://github.com/jackindisguise/memorizing-the-constitution/releases/latest)
+![Notes](https://img.shields.io/static/v1?label=notes&message=139&color=brightgreen) ![Cards](https://img.shields.io/static/v1?label=cards&message=2950&color=orange)
+[![AnkiWeb](https://img.shields.io/static/v1?label=AnkiWeb&message=Shared%20deck&color=0a6cff)](https://ankiweb.net/shared/info/264697221) ![Node](https://img.shields.io/static/v1?label=node&message=%E2%89%A522.12&color=339933)
 
 **An Anki deck for learning the wording of the United States Constitution by heart, one blank at a time.**
 This project holds everything needed to generate the deck's data and package.
