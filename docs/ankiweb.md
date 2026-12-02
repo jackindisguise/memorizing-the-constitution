@@ -14,7 +14,7 @@ The Preamble, Articles I–VII and all 27 amendments, one note per clause, in or
 ### Understanding the Constitution
 The companion deck on what each clause does, in plain English.
 
-[![Latest release](https://img.shields.io/github/v/release/jackindisguise/understanding-the-constitution)](https://github.com/jackindisguise/understanding-the-constitution/releases/latest) [![Source](https://img.shields.io/static/v1?label=source&message=GitHub&logo=github&color=181717)](https://github.com/jackindisguise/understanding-the-constitution)
+[![Latest release](https://img.shields.io/github/v/release/jackindisguise/understanding-the-constitution)](https://github.com/jackindisguise/understanding-the-constitution/releases/latest) [![AnkiWeb](https://img.shields.io/static/v1?label=AnkiWeb&message=Shared%20deck&color=0a6cff)](https://ankiweb.net/shared/info/2006476325) [![Source](https://img.shields.io/static/v1?label=source&message=GitHub&logo=github&color=181717)](https://github.com/jackindisguise/understanding-the-constitution)
 
 ---
 
